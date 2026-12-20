@@ -79,7 +79,7 @@ button:focus-visible,a:focus-visible,input:focus-visible+span{outline:3px solid 
 </div>
 
 <style>
-.menu{display:grid;gap:10px;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:20px;padding:0;list-style:none}
+.menu{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:20px;padding:0;list-style:none}
 .menu li{border-top:4px solid var(--red);padding-top:10px}
 .menu b{display:block;font:700 20px/1.2 "Playfair Display",serif}
 .menu span{color:var(--mut);font-size:15px}
@@ -95,6 +95,7 @@ button:focus-visible,a:focus-visible,input:focus-visible+span{outline:3px solid 
       <li><b>Apfel-Rotkohl</b><span>Mit Boskop und Apfelsaft</span></li>
       <li><b>Coleslaw</b><span>Cremig und mild</span></li>
       <li><b>Rote Zwiebeln</b><span>Eingelegt, für die Frische</span></li>
+      <li><b>Classic BBQ-Sauce</b><span>Mit Malzbier, alkoholfrei, zum Dippen</span></li>
     </ul>
   </div>
 </section>
@@ -145,7 +146,8 @@ button:focus-visible,a:focus-visible,input:focus-visible+span{outline:3px solid 
       <div class="cols">
         <label class="it"><input type="checkbox" id="rzwiebel"><span><b>9 rote Zwiebeln</b><small>6 für die Glasur, 3 zum Einlegen</small></span></label>
         <label class="it"><input type="checkbox" id="gzwiebel"><span><b>1 Gemüsezwiebel</b><small>Rotkohl</small></span></label>
-        <label class="it"><input type="checkbox" id="knobi"><span><b>1 Knolle Knoblauch</b><small>Glasur</small></span></label>
+        <label class="it"><input type="checkbox" id="zwiebeln-bbq"><span><b>4 Zwiebeln</b><small>BBQ-Sauce</small></span></label>
+        <label class="it"><input type="checkbox" id="knobi"><span><b>2 Knollen Knoblauch</b><small>Glasur und BBQ-Sauce</small></span></label>
         <label class="it"><input type="checkbox" id="zitrone"><span><b>2 Zitronen</b><small>Glasur</small></span></label>
         <label class="it"><input type="checkbox" id="spitzkohl"><span><b>1 Spitzkohl, ca. 1 kg</b><small>Coleslaw · alternativ kleiner Weißkohl</small></span></label>
         <label class="it"><input type="checkbox" id="moehren"><span><b>3 Möhren</b><small>Coleslaw</small></span></label>
@@ -167,11 +169,16 @@ button:focus-visible,a:focus-visible,input:focus-visible+span{outline:3px solid 
       <div class="cols">
         <label class="it"><input type="checkbox" id="apfelsaft"><span><b>2 Liter naturtrüber Apfelsaft</b><small>Mop-Sauce 500 ml, Glasur 600 ml, Rotkohl 200 ml, Tropfschale 300 ml</small></span></label>
         <label class="it"><input type="checkbox" id="balsamico"><span><b>Aceto balsamico bianco, mind. 150 ml</b><small>Mop-Sauce</small></span></label>
-        <label class="it"><input type="checkbox" id="ahorn"><span><b>Ahornsirup, 250-ml-Flasche</b><small>Mop-Sauce und Glasur</small></span></label>
+        <label class="it"><input type="checkbox" id="ahorn"><span><b>Ahornsirup, 2 Flaschen à 250 ml</b><small>ca. 300 ml · Mop-Sauce, Glasur, BBQ-Sauce</small></span></label>
         <label class="it"><input type="checkbox" id="fond"><span><b>Rinderfond oder Rinderbrühe, 500 ml</b><small>Glasur (450 ml)</small></span></label>
         <label class="it"><input type="checkbox" id="essig"><span><b>Apfelessig, 500 ml</b><small>Zwiebeln, Coleslaw, Rotkohl, Glasur</small></span></label>
         <label class="it"><input type="checkbox" id="vanille"><span><b>Vanilleextrakt oder 1 Vanilleschote</b><small>Glasur</small></span></label>
         <label class="it"><input type="checkbox" id="mayo"><span><b>Mayonnaise, ca. 150 g</b><small>Coleslaw</small></span></label>
+        <label class="it"><input type="checkbox" id="malzbier"><span><b>Malzbier, 1 Flasche 330 ml</b><small>BBQ-Sauce (300 ml) · alkoholfrei</small></span></label>
+        <label class="it"><input type="checkbox" id="balsamico-dunkel"><span><b>Aceto balsamico dunkel, 50 ml</b><small>BBQ-Sauce</small></span></label>
+        <label class="it"><input type="checkbox" id="ruebenkraut"><span><b>Zuckerrübenkraut, 1 Glas</b><small>BBQ-Sauce (50 g)</small></span></label>
+        <label class="it"><input type="checkbox" id="ketchup"><span><b>Tomatenketchup, kleine Flasche</b><small>BBQ-Sauce (100 g)</small></span></label>
+        <label class="it"><input type="checkbox" id="tomatenmark"><span><b>Tomatenmark, 1 Tube</b><small>BBQ-Sauce (2 EL)</small></span></label>
       </div>
     </div>
 
@@ -188,11 +195,11 @@ button:focus-visible,a:focus-visible,input:focus-visible+span{outline:3px solid 
       <p class="hint">Erst zu Hause schauen, was da ist. Würzmischung aus dem Buch, 8-fache Menge (Rest gut verschlossen aufheben), ohne Schärfe für die Kinder.</p>
       <div class="cols">
         <label class="it"><input type="checkbox" id="knoblauchgranulat"><span><b>Knoblauchgranulat</b><small>4 TL · statt Koriander</small></span></label>
-        <label class="it"><input type="checkbox" id="zwiebelpulver"><span><b>Zwiebelpulver</b><small>8 TL</small></span></label>
-        <label class="it"><input type="checkbox" id="provence"><span><b>Kräuter der Provence</b><small>8 EL</small></span></label>
+        <label class="it"><input type="checkbox" id="zwiebelpulver"><span><b>Zwiebelpulver</b><small>10 TL · auch für BBQ-Sauce</small></span></label>
+        <label class="it"><input type="checkbox" id="provence"><span><b>Kräuter der Provence</b><small>8 EL – ein normales Gewürzglas reicht meist nicht, lieber 2 Gläser mitnehmen</small></span></label>
         <label class="it"><input type="checkbox" id="meersalz"><span><b>Grobes Meersalz</b><small>16 EL</small></span></label>
         <label class="it"><input type="checkbox" id="rohrzucker"><span><b>Rohrzucker oder Zucker</b><small>8 EL für die Würzmischung, plus etwas für Beilagen</small></span></label>
-        <label class="it"><input type="checkbox" id="edelsuess"><span><b>Paprikapulver edelsüß</b><small>8 TL</small></span></label>
+        <label class="it"><input type="checkbox" id="edelsuess"><span><b>Paprikapulver edelsüß</b><small>10 TL · auch für BBQ-Sauce</small></span></label>
         <label class="it"><input type="checkbox" id="geraeuchert"><span><b>Geräuchertes Paprikapulver, mild</b><small>8 TL · statt rosenscharf</small></span></label>
         <label class="it"><input type="checkbox" id="salz"><span><b>Feines Salz</b><small>Beilagen</small></span></label>
         <label class="it"><input type="checkbox" id="lorbeer"><span><b>Lorbeerblätter und Nelken</b><small>2 Blätter, 3 Nelken · Rotkohl</small></span></label>
@@ -239,6 +246,9 @@ button:focus-visible,a:focus-visible,input:focus-visible+span{outline:3px solid 
       <div class="rz"><h3>Apfel-Glasur</h3>
         <p>6 rote Zwiebeln in Streifen, 6 angedrückte Knoblauchzehen, 8 EL Ahornsirup, Saft von 1,5 Zitronen, 450 ml Rinderfond, 600 ml Apfelsaft, 1,5 EL Apfelessig, ein paar Tropfen Vanille, 1,5 TL Salz. Auf die Hälfte einkochen, abseihen. Ergibt ca. 450 ml: ein Drittel zum Glasieren, der Rest warm als Soße zu Klößen und Ribs. Die Zwiebeln aufheben und zum Servieren auf die Ribs geben.</p>
         <span class="when">Vortag</span></div>
+      <div class="rz"><h3>Classic BBQ-Sauce</h3>
+        <p>Doppelte Menge (S. 57), ca. 600 ml, alkoholfrei: 8 EL Ahornsirup, 4 Zwiebeln und 4 Knoblauchzehen gewürfelt, 2 EL Tomatenmark, 2 TL Paprikapulver edelsüß, 2 TL Zwiebelpulver, 300 ml Malzbier, 50 ml Aceto balsamico (dunkel), 50 g Zuckerrübenkraut, 100 g Tomatenketchup, Salz und Pfeffer. Ahornsirup erhitzen, Zwiebeln und Knoblauch darin glasig anschwitzen. Tomatenmark einrühren, Paprika- und Zwiebelpulver kurz mitrösten, mit Malzbier ablöschen, Balsamico dazu und sirupartig einkochen. Mit Salz und Pfeffer abschmecken, dann Zuckerrübenkraut und Ketchup einrühren. Kalt oder warm zu den Ribs.</p>
+        <span class="when">Vortag</span></div>
       <div class="rz"><h3>Rote Zwiebeln</h3>
         <p>3 Zwiebeln in Ringe schneiden und ins Glas geben. 150 ml Apfelessig, 150 ml Wasser, 1 EL Zucker und 1 TL Salz aufkochen und heiß darübergießen.</p>
         <span class="when">Vortag</span></div>
@@ -270,7 +280,7 @@ button:focus-visible,a:focus-visible,input:focus-visible+span{outline:3px solid 
     <h3>Am Vortag</h3>
     <ul class="steps">
       <li><time>Abends</time><span>Silberhaut entfernen, Würzmischung mahlen, Ribs einreiben, abgedeckt in den Kühlschrank<small>mindestens 6 Stunden, über Nacht ist ideal</small></span></li>
-      <li><time>Abends</time><span>Glasur kochen, rote Zwiebeln einlegen, Coleslaw und Rotkohl machen</span></li>
+      <li><time>Abends</time><span>Glasur und BBQ-Sauce kochen, rote Zwiebeln einlegen, Coleslaw und Rotkohl machen</span></li>
       <li><time>Abends</time><span>Gasflasche prüfen</span></li>
     </ul>
     <h3>Am Tag</h3>
